@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy | Tap Game Lab</title>
+<meta name="description" content="How the Tap Game Lab games Squish 4096, Grid Pop, Merge Drop and Stack Up handle your data.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Lilita+One&display=swap">
+<style>
+  :root {
+    --bg: #f4f3fb; --surface: #ffffff; --fg: #15183d; --muted: #5b5f8b; --line: #dfdef0; --accent: #2c34a3;
+    --mint: #38d9a9; --sun: #ffd43b; --coral: #ff6b6b; --flame: #ff8a3d;
+    --display: "Lilita One", "Baloo 2", system-ui, sans-serif;
+    --body: "Baloo 2", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101333; --surface: #1a1f52; --fg: #f5f3ff; --muted: #a8acd9; --line: #2a3070; --accent: #ffd43b; color-scheme: dark; }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  .page { max-width: 720px; margin: 0 auto; padding: 44px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); display: grid; gap: 40px; }
+  .masthead { display: grid; gap: 14px; }
+  .studio { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+  .mark { width: 48px; height: 31px; flex: none; }
+  h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(42px, 10vw, 62px); line-height: 0.95; letter-spacing: 0.01em; }
+  .meta { margin: 0; color: var(--muted); font-size: 15px; }
+  .covers { display: grid; gap: 6px; margin-top: 8px; }
+  .label { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .games { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .games li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 16px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .games code { font-family: var(--mono); font-size: 13px; color: var(--muted); overflow-wrap: anywhere; min-width: 0; }
+  .short { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; display: grid; gap: 10px; }
+  .short h2 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .short ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .short li { display: grid; grid-template-columns: 14px 1fr; gap: 12px; align-items: start; font-weight: 500; }
+  .short li::before { content: ""; width: 10px; height: 10px; margin-top: 9px; border-radius: 50%; background: var(--accent); }
+  .policy { display: grid; gap: 34px; }
+  .policy section { display: grid; gap: 10px; }
+  .policy h2 { margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; }
+  .policy p { margin: 0; max-width: 65ch; }
+  .data { margin: 2px 0; border-top: 1px solid var(--line); }
+  .data div { display: grid; grid-template-columns: minmax(150px, 0.75fr) 1.6fr; gap: 2px 18px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .data dt { font-weight: 700; }
+  .data dd { margin: 0; color: var(--muted); min-width: 0; }
+  .path { font-weight: 600; white-space: nowrap; }
+  a { color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .email { font-size: 19px; font-weight: 700; overflow-wrap: anywhere; }
+  @media (max-width: 520px) { .data div { grid-template-columns: 1fr; } .page { padding-top: 28px; padding-bottom: 48px; gap: 32px; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="masthead">
+    <a class="studio" href="./">
+      <svg class="mark" viewBox="0 0 56 36" aria-hidden="true">
+        <circle cx="13" cy="21" r="11" fill="#38d9a9"></circle>
+        <circle cx="31" cy="14" r="9" fill="#ffd43b"></circle>
+        <circle cx="45" cy="24" r="8" fill="#ff6b6b"></circle>
+        <circle cx="28" cy="29" r="5" fill="#ff8a3d"></circle>
+      </svg>
+      <span>Tap Game Lab</span>
+    </a>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated <time datetime="2026-11-27">27 November 2026</time></p>
+    <div class="covers">
+      <span class="label">Apps covered</span>
+      <ul class="games">
+        <li><b>Squish 4096</b><code>com.tapgamelab.squish4096</code></li>
+        <li><b>Grid Pop</b><code>com.tapgamelab.gridpop</code></li>
+        <li><b>Merge Drop</b><code>com.tapgamelab.mergedrop</code></li>
+        <li><b>Stack Up</b><code>com.tapgamelab.stackup</code></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="short" aria-labelledby="short-h">
+    <h2 id="short-h">In short</h2>
+    <ul>
+      <li>Your progress stays on your phone. There are no accounts and no game servers.</li>
+      <li>Ads come from Google AdMob, which collects device data to show and measure them.</li>
+      <li>In the EEA, the UK and Switzerland, you choose whether ads are personalised.</li>
+    </ul>
+  </section>
+
+  <article class="policy">
+    <section aria-labelledby="store-h">
+      <h2 id="store-h">What the games store</h2>
+      <p>Your progress (best scores, coins, unlocked looks, power-ups and settings) is saved only on your device. We do not run accounts, and we do not receive or store your game data on our own servers. Uninstalling a game or clearing its storage deletes this data.</p>
+    </section>
+
+    <section aria-labelledby="ads-h">
+      <h2 id="ads-h">Advertising</h2>
+      <p>The games show a banner ad and offer short video ads that you can choose to watch for a reward. Ads come from Google AdMob. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK collects the data below and shares it with Google.</p>
+      <dl class="data">
+        <div><dt>Device identifiers</dt><dd>The Android advertising ID and app set ID</dd></div>
+        <div><dt>IP address</dt><dd>May be used to estimate your general location</dd></div>
+        <div><dt>App and ad interactions</dt><dd>App launches, taps and video views</dd></div>
+        <div><dt>Diagnostics</dt><dd>App performance and crash data</dd></div>
+      </dl>
+      <p>This data is encrypted in transit. Google explains how it uses this data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+    </section>
+
+    <section aria-labelledby="choice-h">
+      <h2 id="choice-h">Your choices</h2>
+      <p>If you are in the European Economic Area, the UK or Switzerland, the game asks for your consent with Google's consent form before personalised ads are shown. You can change your choice at any time with the <b>Privacy settings</b> button on the game's home screen.</p>
+      <p>You can reset your advertising ID or opt out of personalised ads in your phone's settings: <span class="path">Settings &gt; Google &gt; Ads</span> or <span class="path">Settings &gt; Privacy &gt; Ads</span>, depending on the phone.</p>
+    </section>
+
+    <section aria-labelledby="reviews-h">
+      <h2 id="reviews-h">Reviews</h2>
+      <p>Now and then, after a good moment in a game, the game may ask Google Play to show its rating card. Any review you leave goes to Google Play, not to us.</p>
+    </section>
+
+    <section aria-labelledby="kids-h">
+      <h2 id="kids-h">Children</h2>
+      <p>These games are not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+    </section>
+
+    <section aria-labelledby="changes-h">
+      <h2 id="changes-h">Changes to this policy</h2>
+      <p>If this policy changes, the new version will appear on this page with a new date.</p>
+    </section>
+
+    <section aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>Questions about this policy or your data:</p>
+      <p class="email">nihal.r.19.20@gmail.com</p>
+    </section>
+  </article>
+</main>
+</body>
+</html>
